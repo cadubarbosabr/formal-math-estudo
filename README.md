@@ -1,8 +1,26 @@
 # Leitor Web — `anthropics/formal-math`
 
+<p align="left">
+  <a href="https://cadubarbosabr.github.io/formal-math-estudo/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Live%20Portal-GitHub%20Pages-0e75b6?style=flat-square&logo=githubpages&logoColor=white" alt="Live Portal" />
+  </a>
+  <img src="https://img.shields.io/badge/Lean%204-6%2C464%20files-1e293b?style=flat-square" alt="Lean 4" />
+  <img src="https://img.shields.io/badge/Language-PT%20%2F%20EN-0f766e?style=flat-square" alt="PT / EN" />
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat-square" alt="Apache-2.0 License" />
+  </a>
+</p>
+
 Interface web (Português com alternância instantânea para Inglês) para facilitar a leitura dos artigos, descobertas, revelações, próximos passos e formalizações em **Lean 4** do repositório **[anthropics/formal-math](https://github.com/anthropics/formal-math)** (commit `487d55985d80f85f6b749248c513ec43eae38336`).
 
-🌐 **Acesse no ar (GitHub Pages):** https://cadubarbosabr.github.io/formal-math-estudo/
+🌐 **Acesse no ar (GitHub Pages):** [cadubarbosabr.github.io/formal-math-estudo](https://cadubarbosabr.github.io/formal-math-estudo/)
+
+| Métrica | Escopo indexado |
+| :--- | :---: |
+| Arquivos `.lean` visualizáveis | **6.464** |
+| Declarações formais | **120.701** |
+| Conexões de import (grafos SVG) | **26.797** |
+| PDFs locais + Markdown | **6 PDFs · 22 `.md`** |
 
 ## Referência em destaque
 
